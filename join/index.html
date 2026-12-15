@@ -143,7 +143,7 @@ footer{margin-top:80px;padding:45px 6% 24px;color:#9fb6c0;background:#041a25}
         <div class="form-box" id="formBox">
           <div class="placeholder" id="formPlaceholder">The sign-up form will appear here.<small>Opening shortly.</small></div>
         </div>
-        <p class="fallback">Trouble with the form? Write to <a href="mailto:info@needandknow.com">info@needandknow.com</a>.</p>
+        <p class="fallback">Form not loading? Some browsers and networks block embedded forms. <a href="https://tally.so/r/WJ8jVR" id="formDirect" target="_blank" rel="noopener">Open the form in a new tab</a>, or write to <a href="mailto:info@needandknow.com">info@needandknow.com</a>.</p>
       </div>
 
       <aside>
@@ -179,6 +179,7 @@ footer{margin-top:80px;padding:45px 6% 24px;color:#9fb6c0;background:#041a25}
 const TALLY_FORM_ID = 'WJ8jVR';
 
 if (TALLY_FORM_ID) {
+  document.getElementById('formDirect').href = `https://tally.so/r/${TALLY_FORM_ID}`;
   const box = document.getElementById('formBox');
   box.innerHTML = '';
   const frame = document.createElement('iframe');
