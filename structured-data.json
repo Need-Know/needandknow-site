@@ -23,5 +23,22 @@
   "foundingLocation": {
     "@type": "Place",
     "name": "Switzerland"
-  }
+  },
+  "parentOrganization": {
+    "@type": "NGO",
+    "name": "Sustainability Collaboration Center (SCC)"
+  },
+  "founder": [
+    {
+      "@type": "Person",
+      "name": "Radhika Murti",
+      "honorificPrefix": "Dr",
+      "jobTitle": "Co-founder, Sustainability & partnerships"
+    },
+    {
+      "@type": "Person",
+      "name": "Nikos Antonogiannis",
+      "jobTitle": "Co-founder, Product & technology"
+    }
+  ]
 }
